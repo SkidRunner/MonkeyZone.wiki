@@ -11,12 +11,8 @@
 * [Items](https://github.com/SkidRunner/MonkeyZone/wiki/Items)
 * [Areas](https://github.com/SkidRunner/MonkeyZone/wiki/Areas)
 * [Buildings](https://github.com/SkidRunner/MonkeyZone/wiki/Buildings)
-* [Existing Features](https://github.com/SkidRunner/MonkeyZone/wiki/)
-* [Frequently Asked Questions](https://github.com/SkidRunner/MonkeyZone/wiki/)
+* [Existing Features](https://github.com/SkidRunner/MonkeyZone/wiki/Existing-Features)
+* [Frequently Asked Questions](https://github.com/SkidRunner/MonkeyZone/wiki/Frequently-Asked-Questions)
 ---
 #### Develop
-* [Creating a Release](https://github.com/SkidRunner/MonkeyZone/wiki/)
-* [Level Creation](https://github.com/SkidRunner/MonkeyZone/wiki/)
-* [Character Creation](https://github.com/SkidRunner/MonkeyZone/wiki/)
-* [Costume Creation](https://github.com/SkidRunner/MonkeyZone/wiki/)
-* [Audio Creation](https://github.com/SkidRunner/MonkeyZone/wiki/)
+* Nothing to Report!
