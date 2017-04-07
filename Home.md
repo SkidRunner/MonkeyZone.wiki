@@ -1,11 +1,6 @@
 # Welcome to the MonkeyZone wiki!
-
-MonkeyZone's main purpose is to showcase jMonkeyEngine 3's features. A story beyond one that enables a bit of immersion and humor would be redundant for our purposes. The goal of MonkeyZone is to be a fully functional game with great looking assets, for two main purposes:
-
-1. An impressive demo to attract more users
-2. Carefully laid out example code for a 'complete game' sample
-
-Some great side effects/goals:
-* The core developers get to "eat their own dog food" when they're making a game with jME3 instead of extending it.
-* A great collection of free assets is created.
-* Any developer can start their own branch of the game to prototype their own unique concept or make a "MonkeyZone derivative".
+MonkeyZone is a game about concurring the monkey-verse with advanced technology and weaponry.
+## Concept
+Taking inspiration from [Activision](https://www.wikipedia.org/wiki/Activision)'s [BattleZone](https://www.wikipedia.org/wiki/Battlezone_(1998_video_game)), and [BattleZoneII](https://www.wikipedia.org/wiki/Battlezone_II:_Combat_Commander), MonkeyZone aims to combine elements from rts([real-time strategy](https://www.wikipedia.org/wiki/Real-time_strategy)), fps([first-person shooter](https://www.wikipedia.org/wiki/First-person_shooter)), and rpg([role-playing](https://www.wikipedia.org/wiki/Role-playing_video_game)) games.
+## Get Involved
+[Become a Monkey](https://hub.jmonkeyengine.org/) and join the jMonkeyEngine community. MonkeyZone started in the community and was designed for the community. The start to joining any project is getting the [source](https://github.com/jMonkeyEngine/monkeyzone) and learning the design, implementation, and requirements. IMHO: project health is dirrectly related to the size of it's community, and the number of contributions. Spread the word to like minded individuals wanting to create a game like this (Monkeys get a badge for being a [promoter](https://hub.jmonkeyengine.org/badges/25/promoter)).
